@@ -1,0 +1,64 @@
+{
+  "split": "holdout",
+  "reference": "approximate visual outlines; empty predictions score zero",
+  "cases": [
+    {
+      "case": "fadul-7-1-ring",
+      "status": "ok",
+      "primer": {
+        "iou": 0.9924402336655049,
+        "dice": 0.9962057751059427
+      },
+      "impression": {
+        "iou": 0.9539202499240682,
+        "dice": 0.976416770296678
+      }
+    },
+    {
+      "case": "fadul-8-1-ring",
+      "status": "ok",
+      "primer": {
+        "iou": 0.9817581447464475,
+        "dice": 0.990795115285934
+      },
+      "impression": {
+        "iou": 0.9230176762814342,
+        "dice": 0.9599679583458496
+      }
+    },
+    {
+      "case": "fadul-9-1-ring",
+      "status": "ok",
+      "primer": {
+        "iou": 0.9827187859670062,
+        "dice": 0.9912840821626828
+      },
+      "impression": {
+        "iou": 0.9169661353739483,
+        "dice": 0.9566847514445768
+      }
+    },
+    {
+      "case": "fadul-10-1-ring",
+      "status": "ok",
+      "primer": {
+        "iou": 0.9903144104803493,
+        "dice": 0.9951336384499607
+      },
+      "impression": {
+        "iou": 0.9478435305917753,
+        "dice": 0.9732234809474768
+      }
+    }
+  ],
+  "macro_mean": {
+    "primer": {
+      "iou": 0.986807893714827,
+      "dice": 0.9933546527511301
+    },
+    "impression": {
+      "iou": 0.9354368980428065,
+      "dice": 0.9665732402586453
+    }
+  }
+}

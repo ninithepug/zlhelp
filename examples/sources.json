@@ -1,0 +1,110 @@
+[
+  {
+    "name": "fadul-1-1-ring.png",
+    "specimen": "1-1",
+    "source_file": "Fadul 1-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/565d2bbc-38c0-4a97-9b57-f3ac9304c1dc",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/3a23bc0c-4da6-4d8a-88fb-e3c359514673",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/3a23bc0c-4da6-4d8a-88fb-e3c359514673",
+    "sha256": "1080df73f57cf9a04a2213e74c728601c2b0ed17f56e6af7fe924004e3298a0c"
+  },
+  {
+    "name": "fadul-1-1-side.png",
+    "specimen": "1-1",
+    "source_file": "Fadul 1-1 BF S.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/565d2bbc-38c0-4a97-9b57-f3ac9304c1dc",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/d4153d03-48b3-4466-9acf-59ab496bd848",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/d4153d03-48b3-4466-9acf-59ab496bd848",
+    "sha256": "2c7d0ca6b1ff655506e9ab34f3bb63f3cbe7504308015beee52d57fce576f88b"
+  },
+  {
+    "name": "fadul-2-1-ring.png",
+    "specimen": "2-1",
+    "source_file": "Fadul 2-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/283afc4a-2559-4543-b7c9-e17927882c03",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/fda1aaa8-99ac-4b3b-8abb-6fab8829ca28",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/fda1aaa8-99ac-4b3b-8abb-6fab8829ca28",
+    "sha256": "afa3bad851c9ca71c9d021d9fc9e2f05e0a4a0197dd44e98c86a84f0898aabe0"
+  },
+  {
+    "name": "fadul-3-1-ring.png",
+    "specimen": "3-1",
+    "source_file": "Fadul 3-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/f4bd93f8-1085-48e0-98d1-2875a8424e11",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/668ffb58-e3f5-4260-9254-27fb6f21d611",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/668ffb58-e3f5-4260-9254-27fb6f21d611",
+    "sha256": "9aa98f6dfaf273d4ae18edd6006b73088d5a4c13f3b76a764aae1c160199781a"
+  },
+  {
+    "name": "fadul-4-1-ring.png",
+    "specimen": "4-1",
+    "source_file": "Fadul 4-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/9b397a62-7170-41b8-9db7-598253bed457",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/474f6b5e-4d4e-4799-8916-0d113bbe8d6b",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/474f6b5e-4d4e-4799-8916-0d113bbe8d6b",
+    "sha256": "8bb78498d843db1718b4e2d28395d3468a46bbdae8391ca613ba803263bad439"
+  },
+  {
+    "name": "fadul-5-1-ring.png",
+    "specimen": "5-1",
+    "source_file": "Fadul 5-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/5a7bc7e2-68b4-4c19-833d-0ee05dd06e2b",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/eb465d0e-f061-441c-acf8-cd2eada51b97",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/eb465d0e-f061-441c-acf8-cd2eada51b97",
+    "sha256": "41dcbeb8b7724faf34288da181b8148cdd4368a546b66e1c1fd2de01baf94a2e"
+  },
+  {
+    "name": "fadul-6-1-ring.png",
+    "specimen": "6-1",
+    "source_file": "Fadul 6-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/08ca116d-6208-4176-9531-42e6e4c9474e",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/1ae92028-601c-4686-9f31-4f3ce5cd50a4",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/1ae92028-601c-4686-9f31-4f3ce5cd50a4",
+    "sha256": "c8c9461caf9d14fa444c90af4f6bc7f6e73889f6539f1604ae5503d48078b4c9"
+  },
+  {
+    "name": "fadul-7-1-ring.png",
+    "specimen": "7-1",
+    "source_file": "Fadul 7-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/b3b39e69-42aa-4654-9190-0e2425def343",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/f565d727-78ec-4581-b9a9-db5dd434e9ec",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/f565d727-78ec-4581-b9a9-db5dd434e9ec",
+    "sha256": "27e2d271fae1782e4d2254dfd099226f0ed2d9881c630b31be6d187ef8aef34c"
+  },
+  {
+    "name": "fadul-8-1-ring.png",
+    "specimen": "8-1",
+    "source_file": "Fadul 8-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/4aab555c-ae02-424c-9f02-6c3e7b84fd12",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/5e82c4ac-9194-4f53-858e-4cfee10f56d0",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/5e82c4ac-9194-4f53-858e-4cfee10f56d0",
+    "sha256": "065594fea3f0fcf813de642b09b2844591a916e770994ab9a8bb8830ffcfae52"
+  },
+  {
+    "name": "fadul-9-1-ring.png",
+    "specimen": "9-1",
+    "source_file": "Fadul 9-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/ae9785db-43cc-4127-8ac7-dbabe7a929ff",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/83a2a974-1530-41a1-bfce-d7d7364ca41c",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/83a2a974-1530-41a1-bfce-d7d7364ca41c",
+    "sha256": "6ef5e1267a6da310d4c853dd1ce6a44e2daad73f05258a785603a4c03cd5f39d"
+  },
+  {
+    "name": "fadul-10-1-ring.png",
+    "specimen": "10-1",
+    "source_file": "Fadul 10-1 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/53520692-9e7c-43f2-9540-1eab8b416e2a",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/4e62ab52-c79f-43c7-a1d1-66ceac26abca",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/4e62ab52-c79f-43c7-a1d1-66ceac26abca",
+    "sha256": "7199930a887ed983d636fe07eb352336019f0923d26984233dabb3838da203f3"
+  },
+  {
+    "name": "lightstone-40-ring.png",
+    "specimen": "Lightstone SW 1-2",
+    "source_file": "Lightstone SW 1-2 BF R.png",
+    "specimen_url": "https://tsapps.nist.gov/NRBTD/Studies/Cartridge/Details/e6d99f02-0215-4a27-a5f1-9583d63d2c63",
+    "measurement_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/Details/3670ec67-df00-4f45-ac3e-1372d1ae76f1",
+    "download_url": "https://tsapps.nist.gov/NRBTD/Studies/CartridgeMeasurement/DownloadMeasurement/3670ec67-df00-4f45-ac3e-1372d1ae76f1",
+    "sha256": "9ed15dd94bbfa3227206ca4f21f916f90c445a3caf7d3fc66dad0b3726b39d5d"
+  }
+]

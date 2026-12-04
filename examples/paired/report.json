@@ -1,0 +1,42 @@
+{
+  "caller_declared_same_specimen": true,
+  "framing": "nist",
+  "reference": {
+    "input": "fadul-1-1-ring.png",
+    "sha256": "c691cc37bcd083058052f2706d7ea3f2486d7732227f63ec5a1a25f07cd7081b",
+    "independent_status": "ok",
+    "independent_reason": "Accepted rim and central impression candidates."
+  },
+  "target": {
+    "input": "fadul-1-1-side.png",
+    "sha256": "423009c1ffdbde801852dbd84eabe80c869c37060282736f0f03e82456505998",
+    "independent_status": "partial",
+    "independent_reason": "Primer accepted; central impression needs review."
+  },
+  "registration": {
+    "status": "aligned",
+    "source_center_xy": [
+      369.03,
+      273.74
+    ],
+    "mapped_center_xy": [
+      369.01718043022544,
+      273.7256257783887
+    ],
+    "scale": 1.000074349151696,
+    "rotation_clockwise_deg": 0.02263783934901653,
+    "fit_angle_margin": 0.288,
+    "outer_angle_margin": 0.139,
+    "initial_angle_disagreement_deg": 0,
+    "fit_correlation": 0.59,
+    "outer_correlation": 0.778,
+    "outer_quadrant_correlations": [
+      0.687,
+      0.81,
+      0.749,
+      0.849
+    ]
+  },
+  "target_projected_pixels": 22805,
+  "target_independent_pixels": 0
+}

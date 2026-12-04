@@ -1,0 +1,647 @@
+[
+  {
+    "input": "fadul-1-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.943,
+      "rim_coverage": 1.0,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        369.03,
+        273.74
+      ],
+      "radius_px": 194.93,
+      "impression_score": 1.283
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 55.3,
+        "area_px": 575
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.06
+      }
+    },
+    "pixels": {
+      "primer": 119369,
+      "primer_surface": 96564,
+      "impression": 22805,
+      "aperture_shear": 575,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 51405
+    }
+  },
+  {
+    "input": "fadul-1-1-side.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "partial",
+    "reason": "Primer accepted; central impression needs review.",
+    "metrics": {
+      "rim_score": 1.412,
+      "rim_coverage": 0.681,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        369.03,
+        273.74
+      ],
+      "radius_px": 192.81,
+      "impression_score": 0.34
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "unresolved",
+        "reason": "Primer or firing-pin impression is missing or too small.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "firing_pin_shear": {
+        "status": "unresolved",
+        "reason": "Primer or firing-pin impression is missing or too small.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "unresolved",
+        "reason": "Primer or firing-pin impression is missing or too small.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      }
+    },
+    "pixels": {
+      "primer": 116778,
+      "primer_surface": 0,
+      "impression": 0,
+      "aperture_shear": 0,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 0
+    }
+  },
+  {
+    "input": "fadul-10-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.688,
+      "rim_coverage": 0.944,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        364.79,
+        265.26
+      ],
+      "radius_px": 190.69,
+      "impression_score": 1.286
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 129.1,
+        "area_px": 430
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.03
+      }
+    },
+    "pixels": {
+      "primer": 114235,
+      "primer_surface": 90683,
+      "impression": 23552,
+      "aperture_shear": 430,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 45581
+    }
+  },
+  {
+    "input": "fadul-2-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.495,
+      "rim_coverage": 0.917,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        360.56,
+        261.03
+      ],
+      "radius_px": 190.69,
+      "impression_score": 1.262
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 3.0,
+        "area_px": 1564
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.17
+      }
+    },
+    "pixels": {
+      "primer": 114255,
+      "primer_surface": 94325,
+      "impression": 19930,
+      "aperture_shear": 1564,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 52662
+    }
+  },
+  {
+    "input": "fadul-3-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.703,
+      "rim_coverage": 0.944,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        356.32,
+        265.26
+      ],
+      "radius_px": 190.69,
+      "impression_score": 1.518
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 101.5,
+        "area_px": 468
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.14
+      }
+    },
+    "pixels": {
+      "primer": 114243,
+      "primer_surface": 91309,
+      "impression": 22934,
+      "aperture_shear": 468,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 49158
+    }
+  },
+  {
+    "input": "fadul-4-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.698,
+      "rim_coverage": 0.986,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        369.03,
+        269.5
+      ],
+      "radius_px": 188.58,
+      "impression_score": 1.278
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "unresolved",
+        "reason": "Several stripe bands have comparable support.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "plausible_regions": 4
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.02
+      }
+    },
+    "pixels": {
+      "primer": 111720,
+      "primer_surface": 89849,
+      "impression": 21871,
+      "aperture_shear": 0,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 46664
+    }
+  },
+  {
+    "input": "fadul-5-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.609,
+      "rim_coverage": 0.931,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        356.32,
+        265.26
+      ],
+      "radius_px": 192.81,
+      "impression_score": 1.351
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "unresolved",
+        "reason": "Several stripe bands have comparable support.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "plausible_regions": 7
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.07
+      }
+    },
+    "pixels": {
+      "primer": 116799,
+      "primer_surface": 92511,
+      "impression": 24288,
+      "aperture_shear": 0,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 46753
+    }
+  },
+  {
+    "input": "fadul-6-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.728,
+      "rim_coverage": 0.986,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        373.26,
+        265.26
+      ],
+      "radius_px": 197.05,
+      "impression_score": 1.489
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.12
+      }
+    },
+    "pixels": {
+      "primer": 121985,
+      "primer_surface": 100539,
+      "impression": 21446,
+      "aperture_shear": 0,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 53736
+    }
+  },
+  {
+    "input": "fadul-7-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.707,
+      "rim_coverage": 0.931,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        360.56,
+        269.5
+      ],
+      "radius_px": 197.05,
+      "impression_score": 1.476
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 16.2,
+        "area_px": 220
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.01
+      }
+    },
+    "pixels": {
+      "primer": 121982,
+      "primer_surface": 99189,
+      "impression": 22793,
+      "aperture_shear": 220,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 52716
+    }
+  },
+  {
+    "input": "fadul-8-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.283,
+      "rim_coverage": 0.806,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        347.85,
+        273.74
+      ],
+      "radius_px": 192.81,
+      "impression_score": 1.337
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 176.0,
+        "area_px": 1062
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.03
+      }
+    },
+    "pixels": {
+      "primer": 116793,
+      "primer_surface": 90917,
+      "impression": 25876,
+      "aperture_shear": 1062,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 43181
+    }
+  },
+  {
+    "input": "fadul-9-1-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.567,
+      "rim_coverage": 0.944,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        364.79,
+        273.74
+      ],
+      "radius_px": 192.81,
+      "impression_score": 1.386
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 125.5,
+        "area_px": 541
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.05
+      }
+    },
+    "pixels": {
+      "primer": 116796,
+      "primer_surface": 93145,
+      "impression": 23651,
+      "aperture_shear": 541,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 50129
+    }
+  },
+  {
+    "input": "lightstone-40-ring.png",
+    "framing": "nist",
+    "detail_work_size": [
+      720,
+      540
+    ],
+    "width": 720,
+    "height": 540,
+    "status": "ok",
+    "reason": "Accepted rim and central impression candidates.",
+    "metrics": {
+      "rim_score": 1.894,
+      "rim_coverage": 0.986,
+      "rim_visible_fraction": 1.0,
+      "center_xy": [
+        360.56,
+        277.97
+      ],
+      "radius_px": 209.75,
+      "impression_score": 1.646
+    },
+    "fine_marks": {
+      "aperture_shear": {
+        "status": "candidate",
+        "reason": "Localized parallel texture outside the impression; review its cause.",
+        "direction_degrees": null,
+        "axis_degrees": 175.1,
+        "area_px": 299
+      },
+      "firing_pin_shear": {
+        "status": "not_detected",
+        "reason": "No localized repeatable stripe band passed the screen.",
+        "direction_degrees": null,
+        "axis_degrees": null
+      },
+      "drag": {
+        "status": "not_detected",
+        "reason": "Impression has no pronounced long axis.",
+        "direction_degrees": null,
+        "axis_degrees": null,
+        "aspect_ratio": 1.27
+      }
+    },
+    "pixels": {
+      "primer": 138224,
+      "primer_surface": 107612,
+      "impression": 30612,
+      "aperture_shear": 299,
+      "firing_pin_shear": 0,
+      "drag": 0,
+      "breech_face_candidate": 56040
+    }
+  }
+]
