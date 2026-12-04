@@ -9,11 +9,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from scipy import ndimage as ndi
 
-from cartridge_mask import segment
+from cartridge_mask import PROFILES, load_scan, segment
 from fine_marks import analyze_fine_marks
 
 EXTENSIONS = {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp"}
-PROFILES = {"broad": (0.14, 0.56), "nist": (0.31, 0.42)}
 COLORS = {
     "breech_face_candidate": (219, 58, 56),
     "aperture_shear": (62, 192, 94),
@@ -149,14 +148,7 @@ def detail_layers(rgb, core):
 
 
 def process_one(source, output, framing="broad"):
-    with Image.open(source) as file:
-        if getattr(file, "n_frames", 1) != 1:
-            raise ValueError("use one image file per scan; split multi-page stacks first")
-        if file.mode not in {"L", "RGB", "RGBA", "P", "1", "CMYK", "LA"}:
-            raise ValueError("export a display-scaled 8-bit image before running")
-        original = ImageOps.exif_transpose(file).convert("RGBA")
-        rgb = Image.new("RGB", original.size, "white")
-        rgb.paste(original, mask=original.getchannel("A"))
+    rgb = load_scan(source)
     core = segment(rgb, primer_radius_range=PROFILES[framing])
     extras, fine, detail_size = detail_layers(rgb, core)
     masks = {key: core[key] for key in ("primer", "primer_surface", "impression")}

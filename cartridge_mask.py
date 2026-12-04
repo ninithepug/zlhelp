@@ -12,6 +12,22 @@ from PIL import Image, ImageOps
 from scipy import ndimage as ndi
 
 
+PROFILES = {"broad": (0.14, 0.56), "nist": (0.31, 0.42)}
+
+
+def load_scan(source):
+    """Read one display-scaled frame as oriented RGB, compositing alpha on white."""
+    with Image.open(source) as image:
+        if getattr(image, "n_frames", 1) != 1:
+            raise ValueError("use one image file per scan; split multi-page stacks first")
+        if image.mode not in {"L", "RGB", "RGBA", "P", "1", "CMYK", "LA"}:
+            raise ValueError("export a display-scaled 8-bit image before running")
+        rgba = ImageOps.exif_transpose(image).convert("RGBA")
+        rgb = Image.new("RGB", rgba.size, "white")
+        rgb.paste(rgba, mask=rgba.getchannel("A"))
+        return rgb
+
+
 class _Circle(NamedTuple):
     score: float
     x: float

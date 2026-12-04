@@ -9,8 +9,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from scipy import ndimage as ndi
 from scipy.optimize import minimize
 
-from cartridge_mask import segment
-from mask_cases import PROFILES
+from cartridge_mask import PROFILES, load_scan, segment
 
 
 ANGLES = np.deg2rad(np.arange(360))
@@ -139,9 +138,12 @@ def main():
     images = []
     records = []
     for path in (args.reference, args.target):
-        with Image.open(path) as f:
-            images.append(ImageOps.exif_transpose(f).convert("RGB"))
-        records.append({"input": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
+        try:
+            images.append(load_scan(path))
+            digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        except (OSError, ValueError) as exc:
+            parser.error(f"{path.name}: {exc}")
+        records.append({"input": path.name, "sha256": digest})
     if records[0]["sha256"] == records[1]["sha256"]:
         parser.error("supply two distinct views")
     ref, tgt = (segment(im, primer_radius_range=PROFILES[args.framing]) for im in images)
